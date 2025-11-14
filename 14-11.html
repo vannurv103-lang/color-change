@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .ra{
+            height:200px;
+            width: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border: 2px solid black;
+            box-shadow: 5px 5px 10px;
+        border-radius: 10px;
+        background-color: white;
+            
+        }
+        button{
+            
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            text-align: center;
+        border:1px solid black;
+
+        }
+        .v2{
+            text-align: center;
+        }
+        #data1{
+            background-color: red;
+        }
+         #data2{
+            background-color:white;
+        }
+         #data3{
+            background-color: black;
+        }
+         #data4{
+            background-color: blue;
+        }
+         #data5{
+            background-color: orange;
+        }
+         #data6{
+            background-color:blueviolet;
+        }
+         #data7{
+            background-color: green;
+        }
+         #data8{
+            background-color:yellow;
+        }
+    </Style>
+</head>
+<body id="va">
+    <div class="ra">
+        <h3 class="v3">color chanded</h3>
+        <div class="v2">
+        <button id="data1" onclick="change1()"></button>
+        <button id="data2" onclick="change2()"></button>
+        <button id="data3" onclick="change3()"></button>
+        <button id="data4" onclick="change4()"></button>
+        <button id="data5" onclick="change5()"></button>
+        <button id="data6" onclick="change6()"></button>
+        <button id="data7" onclick="change7()"></button>
+        <button id="data8" onclick="change8()"></button>
+        </div>
+    </div>
+    
+    <script>
+        function change1(){
+            document.body.style.backgroundColor="red"
+        }
+        function change2(){
+            document.body.style.backgroundColor="white"
+        }
+        function change3(){
+            document.body.style.backgroundColor="black"
+        }
+        function change4(){
+            document.body.style.backgroundColor="blue"
+        }
+        function change5(){
+            document.body.style.backgroundColor="orange"
+        }
+        function change6(){
+            document.body.style.backgroundColor="blueviolet"
+        }
+        function change5(){
+            document.body.style.backgroundColor="green"
+        }
+        function change8(){
+            document.body.style.backgroundColor="yellow"
+        }
+
+    </script>
+</body>
+</html>
